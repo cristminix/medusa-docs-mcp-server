@@ -1,10 +1,10 @@
 {
   "mcpServers": {
     "medusa-docs": {
-      "command": "node",
-      "args": ["/mnt/data/userdata/projects/medusa-docs-mcp-server/dist/index.js"],
+      "command": "/mnt/data/userdata/projects/medusa-docs-mcp-server/medusa-docs-mcp-go/medusa-docs-mcp",
+      "args": [],
       "env": {
-        "MEDUSA_DOCS_PATH": "/mnt/data/userdata/projects/medusa/www/apps/book/public/llms.txt"
+        "MEDUSA_DOCS_PATH": "/mnt/data/userdata/projects/medusa-docs-mcp-server/docs/medusa-llms-full.txt"
       }
     }
   }
